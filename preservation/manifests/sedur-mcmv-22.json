@@ -13,6 +13,28 @@
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "available": false,
       "certificateSha256": "d7f3429939354ff765faee2119d9124b0a680aed4b948a794897b901ab3b4ef5"
+    },
+    {
+      "sourceId": "sedur-mcmv-22",
+      "title": "Convênios para 1.100 moradias em 22 municípios",
+      "publisher": "SEDUR Bahia",
+      "originalUrl": "https://www.ba.gov.br/sedur/noticias/2026-07/12409/governo-da-bahia-firma-convenios-para-construcao-de-1100-moradias-em-22",
+      "retrievedAt": "2026-11-28T20:06:53Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/sedur/noticias/2026-07/12409/governo-da-bahia-firma-convenios-para-construcao-de-1100-moradias-em-22",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "523",
+      "etag": "\"6b0ab744-20b\"",
+      "last-modified": "Sat, 28 Nov 2026 11:13:08 GMT",
+      "date": "Sat, 28 Nov 2026 20:06:55 GMT",
+      "server": "nginx/1.28.3 (Ubuntu)",
+      "size": 523,
+      "sha256": "f61bae0a59f7c74d1c8b62d71c0ca44ac19ef77252beadf73386f80e719b477c",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/sedur-mcmv-22/2026-11-28T20-06-53Z.html",
+      "available": true,
+      "certificateSha256": "8f8a9cbad59cefb331c385325beae9606a194d96fa422c034c79e13dca61346f"
     }
   ]
 }
