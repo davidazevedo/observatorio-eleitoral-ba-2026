@@ -1586,6 +1586,25 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "available": false,
       "certificateSha256": "26a07fcc3a0aac695f99518eeaf5f47e3b8c1a4dcdbb00271a259ae0cbb7401d"
+    },
+    {
+      "sourceId": "pncp-cipo-55-detail",
+      "title": "Cipó — CE 007/2026 (contratação posteriormente anulada)",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13808936000195/compras/2026/55",
+      "retrievedAt": "2026-11-29T20:34:13Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13808936000195/compras/2026/55",
+      "content-type": "application/json",
+      "date": "Sun, 29 Nov 2026 20:34:15 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 1915,
+      "sha256": "9d631a13a2b3520c1b104305e0d46539879596b60f04b7937b7936bef88d6ab9",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pncp-cipo-55-detail/2026-11-29T20-34-13Z.json",
+      "available": true,
+      "certificateSha256": "0bcd8eaca8e19e366d87320b6210a18b70b6847251c7c669b570f951c91a7747"
     }
   ]
 }
