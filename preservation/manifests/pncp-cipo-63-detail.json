@@ -1632,6 +1632,17 @@
       "rawPath": "preservation/snapshots/pncp-cipo-63-detail/2026-11-28T20-07-17Z.json",
       "available": true,
       "certificateSha256": "2478bd1c4e8d9a1260ea2a2f30e61a0ffc2781f887585b13ae9cc408e0e4222d"
+    },
+    {
+      "sourceId": "pncp-cipo-63-detail",
+      "title": "Cipó — CE 009/2026 (republicação das 50 moradias)",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13808936000195/compras/2026/63",
+      "retrievedAt": "2026-11-29T07:30:44Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "available": false,
+      "certificateSha256": "6bea1355d51e42bf7c5e247d497ad91990578c7bc4f66d744e7ab264f34709d5"
     }
   ]
 }
