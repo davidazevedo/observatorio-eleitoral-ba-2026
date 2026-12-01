@@ -318,6 +318,27 @@
       "error": "TimeoutError: The read operation timed out",
       "available": false,
       "certificateSha256": "f61496d1a085d140dfaab12cd90ef29bafb30a53d4be1f4e1162b011bcf5992a"
+    },
+    {
+      "sourceId": "fm03-belo-despesas",
+      "title": "FM-03 Belo Campo — Portal da Transparência — Empenhos/Liquidações/Pagamentos/Favorecidos",
+      "publisher": "Portal público municipal de Belo Campo",
+      "originalUrl": "https://belocampo-ba.portaltp.com.br/",
+      "retrievedAt": "2026-12-01T02:12:01Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://belocampo-ba.portaltp.com.br/",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "33484",
+      "date": "Tue, 01 Dec 2026 02:12:03 GMT",
+      "cache-control": "private,no-cache, no-store, must-revalidate",
+      "server": "Microsoft-IIS/10.0",
+      "size": 33484,
+      "sha256": "66c9dc3db7f70fdc4e64e45763da6b24acb74c1e6d9b462ed59621ba180a7d2d",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "2107c68a83ffc96435a6295a13fbd01792d10b8ec9f30589cef3a9f4099e5c65"
     }
   ]
 }
