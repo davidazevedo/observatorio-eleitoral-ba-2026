@@ -2073,6 +2073,25 @@
       "rawPath": "preservation/snapshots/cipo-dou-habitacao/2026-12-01T02-09-56Z.html",
       "available": true,
       "certificateSha256": "6961b279e01b882b9492234007f29ec808943767bd7781d5779fdad649321403"
+    },
+    {
+      "sourceId": "cipo-dou-habitacao",
+      "title": "Cipó — aviso de licitação das unidades habitacionais",
+      "publisher": "Diário Oficial da União",
+      "originalUrl": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-722316704",
+      "retrievedAt": "2026-12-02T10:56:05Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-722316704",
+      "content-type": "text/html;charset=UTF-8",
+      "date": "Wed, 02 Dec 2026 10:56:10 GMT",
+      "cache-control": "public",
+      "size": 84028,
+      "sha256": "a568dc7e1ec695baa96d36f00a8fdf36e248a1c0e82818df2afe1d8a154de39a",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/cipo-dou-habitacao/2026-12-02T10-56-05Z.html",
+      "available": true,
+      "certificateSha256": "eca6abdbe05d91987ed9496befbbe6083d14662b6b1291bcd5924fa6f687e0c5"
     }
   ]
 }

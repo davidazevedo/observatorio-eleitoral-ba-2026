@@ -1558,6 +1558,25 @@
       "rawPath": "preservation/snapshots/fm02-lajedo-pncp-detail/2026-12-01T02-10-43Z.json",
       "available": true,
       "certificateSha256": "27bec38895a9f907dd216a26a10bef64fbe232ed399ba2c46c56d24a4fbf228d"
+    },
+    {
+      "sourceId": "fm02-lajedo-pncp-detail",
+      "title": "FM-02 Lajedo — concorrência eletrônica 04/2026",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/16434441000131/compras/2026/26",
+      "retrievedAt": "2026-12-02T10:59:55Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/16434441000131/compras/2026/26",
+      "content-type": "application/json",
+      "date": "Wed, 02 Dec 2026 11:00:21 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 2013,
+      "sha256": "3f3f898520c1529652e3ce3b1e35dceda15c1c0c112a8bd1e3d15a837ed6684c",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-lajedo-pncp-detail/2026-12-02T10-59-55Z.json",
+      "available": true,
+      "certificateSha256": "18405274189d9037fc2a9cad1f346fccf918858296ed5db88cb234d5042fca40"
     }
   ]
 }
