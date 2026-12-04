@@ -618,6 +618,28 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "7c2364ca8f7a6886688029fa78cf4f4b1a9f862bba9a56079e7feae5adc9788d"
+    },
+    {
+      "sourceId": "fm03-belo-sic",
+      "title": "FM-03 Belo Campo — Portal municipal de transparência e SIC",
+      "publisher": "Portal público municipal de Belo Campo",
+      "originalUrl": "https://transparencia.belocampo.ba.gov.br/",
+      "retrievedAt": "2026-12-04T13:32:10Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.belocampo.ba.gov.br/",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "33867",
+      "etag": "\"844b-661ce8f837b9f\"",
+      "last-modified": "Fri, 04 Dec 2026 13:07:39 GMT",
+      "date": "Fri, 04 Dec 2026 13:32:16 GMT",
+      "server": "Apache/2.4.62 (Oracle Linux Server) OpenSSL/3.5.1",
+      "size": 33867,
+      "sha256": "b238a84322ede56eed70e5a23308030be92914604ce5682b82a611436f3ece16",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "9a9b6c039fa9827e1dc99926e7c05f874d78be58a3ac032fb00d89ceb0857772"
     }
   ]
 }
