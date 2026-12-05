@@ -1463,6 +1463,17 @@
       "rawPath": "preservation/snapshots/fm02-aracas-pncp-detail/2026-12-01T02-10-46Z.json",
       "available": true,
       "certificateSha256": "f6ce6eb5be0cd610754387c750d48fc9561284003102384050a92286770378f4"
+    },
+    {
+      "sourceId": "fm02-aracas-pncp-detail",
+      "title": "FM-02 Araçás — concorrência eletrônica 007/2026",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/16131088000110/compras/2026/7",
+      "retrievedAt": "2026-12-05T07:50:28Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "available": false,
+      "certificateSha256": "ffd89fa88901b25492956a67496fb8aabdb4e33c205d9109e0a237f07c8b33d8"
     }
   ]
 }

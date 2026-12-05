@@ -339,6 +339,17 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "2107c68a83ffc96435a6295a13fbd01792d10b8ec9f30589cef3a9f4099e5c65"
+    },
+    {
+      "sourceId": "fm03-belo-despesas",
+      "title": "FM-03 Belo Campo — Portal da Transparência — Empenhos/Liquidações/Pagamentos/Favorecidos",
+      "publisher": "Portal público municipal de Belo Campo",
+      "originalUrl": "https://belocampo-ba.portaltp.com.br/",
+      "retrievedAt": "2026-12-05T07:50:50Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "available": false,
+      "certificateSha256": "e3aef1dc8c09a5f9c3d261d19c5e7a2755aba14df7a37238291f22e641e5e7ba"
     }
   ]
 }

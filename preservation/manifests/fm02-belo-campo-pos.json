@@ -780,6 +780,27 @@
       "rawPath": "preservation/snapshots/fm02-belo-campo-pos/2026-12-04T13-31-47Z.html",
       "available": true,
       "certificateSha256": "de384d5c3ff3e4972a808c23ba8d40861f552cf7b8c60e8e1a92a86acf5645f1"
+    },
+    {
+      "sourceId": "fm02-belo-campo-pos",
+      "title": "FM-02 Belo Campo — comunicação posterior da Cavalgada",
+      "publisher": "Prefeitura de Belo Campo",
+      "originalUrl": "https://www.belocampo.ba.gov.br/Site/Noticias/noticia-120620262339492561-Cavalgada-A-Tradi-o-do-Vaqueiro-re-ne-cerca-de-11-mil-pessoas-e-celebra-a",
+      "retrievedAt": "2026-12-05T07:50:30Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.belocampo.ba.gov.br/Site/Noticias/noticia-120620262339492561-Cavalgada-A-Tradi-o-do-Vaqueiro-re-ne-cerca-de-11-mil-pessoas-e-celebra-a",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "54867",
+      "date": "Sat, 05 Dec 2026 07:50:31 GMT",
+      "cache-control": "private",
+      "server": "Microsoft-IIS/10.0",
+      "size": 54867,
+      "sha256": "40d86d4da54f0def52f4c5c7428663e4f6780592b59a48cc77529ee175687242",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-belo-campo-pos/2026-12-05T07-50-30Z.html",
+      "available": true,
+      "certificateSha256": "5e94b92cef1b7c0a54cb75041bfca4e843da75a8362fc65a2232d5df12f97381"
     }
   ]
 }

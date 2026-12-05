@@ -1586,6 +1586,17 @@
       "rawPath": "preservation/snapshots/pncp-lajedinho-98-detail/2026-11-29T20-34-23Z.json",
       "available": true,
       "certificateSha256": "1cdf89680db928bc0fd64925f0a49a425ad449962d413ca35b8eea5e0df644ec"
+    },
+    {
+      "sourceId": "pncp-lajedinho-98-detail",
+      "title": "Lajedinho — CE 008/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13810544000160/compras/2026/98",
+      "retrievedAt": "2026-12-05T07:50:12Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "available": false,
+      "certificateSha256": "228cae8eb5511c3056ca0e9a3d07a045b039e7ef3faa198dac940ff4d7107275"
     }
   ]
 }

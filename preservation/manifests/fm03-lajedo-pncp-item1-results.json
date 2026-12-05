@@ -288,6 +288,25 @@
       "rawPath": "preservation/snapshots/fm03-lajedo-pncp-item1-results/2026-12-04T13-32-42Z.json",
       "available": true,
       "certificateSha256": "3a7b3386feed6dfb24fdbe122a9ae3d1a2fbf54b7833b84208349028b9842a12"
+    },
+    {
+      "sourceId": "fm03-lajedo-pncp-item1-results",
+      "title": "FM-03 Lajedo do Tabocal — resultados oficiais PNCP item 1 (identificado no JSON original)",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/compras/2026/26/itens/1/resultados",
+      "retrievedAt": "2026-12-05T07:51:08Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/compras/2026/26/itens/1/resultados",
+      "content-type": "application/json",
+      "date": "Sat, 05 Dec 2026 07:51:09 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 1241,
+      "sha256": "91845f25ec6ab64a5ab60f5bc0fe81ff6434195918177007e96d2db10b91483b",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm03-lajedo-pncp-item1-results/2026-12-05T07-51-08Z.json",
+      "available": true,
+      "certificateSha256": "100487da734611f5d6dfa07705d8ecb1c60d6dd25cbe59cc7ac3b46c3ab028f9"
     }
   ]
 }
