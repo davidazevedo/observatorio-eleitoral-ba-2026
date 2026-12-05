@@ -1599,6 +1599,25 @@
       "rawPath": "preservation/snapshots/fm03-lajedo-pncp-history/2026-12-05T07-51-06Z.json",
       "available": true,
       "certificateSha256": "1c964665a6322f9f0a9b300b0b5c40553a5758df4c97c6f9ab408713ce8e3fe3"
+    },
+    {
+      "sourceId": "fm03-lajedo-pncp-history",
+      "title": "FM-03 Lajedo do Tabocal — PNCP historico da compra 26/2026",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/compras/2026/26/historico",
+      "retrievedAt": "2026-12-05T20:36:57Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/compras/2026/26/historico",
+      "content-type": "application/json",
+      "date": "Sat, 05 Dec 2026 20:36:58 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 2618,
+      "sha256": "70e557723cbca540f6251fa5f44c33a420d926737390ea35f8dbfa979201ad15",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm03-lajedo-pncp-history/2026-12-05T20-36-57Z.json",
+      "available": true,
+      "certificateSha256": "0c54d567df2daa4c7871181f5e5704ab21b91287c2c70a98b18e07158cedddb2"
     }
   ]
 }
