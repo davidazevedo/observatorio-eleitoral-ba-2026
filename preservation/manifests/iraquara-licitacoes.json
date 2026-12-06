@@ -2373,6 +2373,26 @@
       "rawPath": "preservation/snapshots/iraquara-licitacoes/2026-12-05T20-32-02Z.html",
       "available": true,
       "certificateSha256": "d8395683c89bb40fc7c4ccf1836bea26045dcf7fc6d0b167bdb2f4b0dc2c7218"
+    },
+    {
+      "sourceId": "iraquara-licitacoes",
+      "title": "Iraquara — Editais de Licitação",
+      "publisher": "Prefeitura Municipal de Iraquara",
+      "originalUrl": "https://www.iraquara.ba.gov.br/portal-da-transparencia/licitacoes/3",
+      "retrievedAt": "2026-12-06T07:37:57Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.iraquara.ba.gov.br/portal-da-transparencia/licitacoes/3",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Sun, 06 Dec 2026 07:37:58 GMT",
+      "cache-control": "no-store, no-cache, must-revalidate",
+      "server": "Apache",
+      "size": 165186,
+      "sha256": "01b6b188b0d2b0255532b671de5cea6a4a64236882bbaacd848920c28f7e58a3",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/iraquara-licitacoes/2026-12-06T07-37-57Z.html",
+      "available": true,
+      "certificateSha256": "14f718895ef9dc9e9c2b7117562ce6c37f019b91d660d747148f337d21ff8c16"
     }
   ]
 }
