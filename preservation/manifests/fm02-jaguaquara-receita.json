@@ -2254,6 +2254,26 @@
       "rawPath": "preservation/snapshots/fm02-jaguaquara-receita/2026-12-07T08-21-05Z.html",
       "available": true,
       "certificateSha256": "e57a3a7b8ac046be5e7a63c5fed03f52ace5814a1514671e5053b74096d24c7d"
+    },
+    {
+      "sourceId": "fm02-jaguaquara-receita",
+      "title": "FM-02 Jaguaquara — receita municipal convênio estadual 28/2026 estádio",
+      "publisher": "Prefeitura de Jaguaquara / Município Online",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/jaguaquara/cidadao/receita",
+      "retrievedAt": "2026-12-08T02:14:54Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/jaguaquara/cidadao/receita",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "900677",
+      "date": "Tue, 08 Dec 2026 02:14:59 GMT",
+      "cache-control": "private",
+      "size": 900677,
+      "sha256": "2aa45047c48b5b80b1366b5c45aeda975dd9fba287ac6bba46305e0b7bc074e3",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-jaguaquara-receita/2026-12-08T02-14-54Z.html",
+      "available": true,
+      "certificateSha256": "ff52fbb88d421c5ccef8004231c149eedfdc859c790554a327dadbbb8f562778"
     }
   ]
 }

@@ -2202,6 +2202,26 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "346ecb2a4864902e211458bf9d15fb7d9ff3e7116fdf0846dd22f477eb37cd74"
+    },
+    {
+      "sourceId": "fm03-jag-despesa",
+      "title": "FM-03 Jaguaquara — Despesa — Empenhos, Liquidações, Pagamentos e Favorecidos; aplicar 2026",
+      "publisher": "Portal público municipal de Jaguaquara",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/jaguaquara/cidadao/despesa",
+      "retrievedAt": "2026-12-08T02:15:18Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/jaguaquara/cidadao/despesa",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "950171",
+      "date": "Tue, 08 Dec 2026 02:15:24 GMT",
+      "cache-control": "private",
+      "size": 950171,
+      "sha256": "e37bf21a9a0f4711736d0e691fdfc22b642a34c7f123d4906e41e9f1cc6b8127",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "43fcad319ecf453e6e710de6f72acf665e092b995cb9ab0f650e418f34d15086"
     }
   ]
 }
