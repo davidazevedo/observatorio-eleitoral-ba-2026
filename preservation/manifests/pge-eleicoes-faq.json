@@ -244,6 +244,28 @@
       "error": "URLError: <urlopen error timed out>",
       "available": false,
       "certificateSha256": "f4d155a778c23eeb4b7252bd0a7b24c58628ac6d5fa2a4385ed458774daf9bbf"
+    },
+    {
+      "sourceId": "pge-eleicoes-faq",
+      "title": "PGE-BA — FAQ Eleições 2026",
+      "publisher": "PGE Bahia",
+      "originalUrl": "https://www.ba.gov.br/pge/perguntas-frequentes-faq",
+      "retrievedAt": "2026-12-08T23:34:56Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/pge/perguntas-frequentes-faq",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "118406",
+      "etag": "\"1796772897\"",
+      "last-modified": "Tue, 08 Dec 2026 23:34:57 GMT",
+      "date": "Tue, 08 Dec 2026 23:34:57 GMT",
+      "cache-control": "private",
+      "size": 118406,
+      "sha256": "9659a9b21757f069ea4fa16581965362402b5652f0cea5441ce4d6cffdfcb3ed",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pge-eleicoes-faq/2026-12-08T23-34-56Z.html",
+      "available": true,
+      "certificateSha256": "8554935dcf5d105d16bc80f273832d5f79c39752568efe14a623527554846596"
     }
   ]
 }

@@ -112,6 +112,28 @@
       "error": "URLError: <urlopen error timed out>",
       "available": false,
       "certificateSha256": "6a34360bad90d61a06b4ae4ed865b7c25276af8702cb6b93cc3643c76d208da7"
+    },
+    {
+      "sourceId": "fm02-aracas-sudesb-term",
+      "title": "FM-02 Araçás — termo SUDESB 31/2026",
+      "publisher": "SUDESB",
+      "originalUrl": "https://www.ba.gov.br/esporte/sites/site-sudesb/files/2026-06/SEI_00142985210_Termo_de_Convenio.pdf",
+      "retrievedAt": "2026-12-08T23:37:16Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/esporte/sites/site-sudesb/files/2026-06/SEI_00142985210_Termo_de_Convenio.pdf",
+      "content-type": "application/pdf",
+      "content-length": "129883",
+      "etag": "\"1fb5b-65526f2af5d6c\"",
+      "last-modified": "Fri, 26 Jun 2026 12:07:08 GMT",
+      "date": "Tue, 08 Dec 2026 23:37:17 GMT",
+      "cache-control": "private",
+      "size": 129883,
+      "sha256": "60bbaa08fcc9d0b2046fe1d1d8bfe8e1ccafde5ca6944c651e608aa0e2e41681",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "2126c38af2d3adef178a609b645198694f28b2521de09754b4a7b91f698cf212"
     }
   ]
 }
