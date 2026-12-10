@@ -1789,6 +1789,25 @@
       "rawPath": "preservation/snapshots/fm03-aracas-pncp-history/2026-12-08T23-38-47Z.json",
       "available": true,
       "certificateSha256": "d068143194fa8d85805a7a8f1031bc4b63c4c736cd0958f595d7c9781b5005cf"
+    },
+    {
+      "sourceId": "fm03-aracas-pncp-history",
+      "title": "FM-03 Araçás — PNCP historico da compra 7/2026",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16131088000110/compras/2026/7/historico",
+      "retrievedAt": "2026-12-10T03:09:44Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16131088000110/compras/2026/7/historico",
+      "content-type": "application/json",
+      "date": "Thu, 10 Dec 2026 03:09:45 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 943,
+      "sha256": "0cf8b5d8ac0946139877b6769fc912ebf191bed5b9677dbd50b36a9c0dce7607",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm03-aracas-pncp-history/2026-12-10T03-09-44Z.json",
+      "available": true,
+      "certificateSha256": "102c04da8e5625c0a83f204cd7c0ff85097235b495af2f560e795e29dcad645d"
     }
   ]
 }
