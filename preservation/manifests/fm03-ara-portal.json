@@ -761,6 +761,28 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "2a626b8a41258caaaaf30cc55e3724cf54ef5e84d71bf113ab0cc4bf6af021c9"
+    },
+    {
+      "sourceId": "fm03-ara-portal",
+      "title": "FM-03 Araçás — Transparência — despesas, contratos, obras e transferências estaduais",
+      "publisher": "Portal público municipal de Araçás",
+      "originalUrl": "https://transparencia.aracas.ba.gov.br/",
+      "retrievedAt": "2026-12-11T05:57:31Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.aracas.ba.gov.br/",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "33867",
+      "etag": "\"844b-6624d154a928e\"",
+      "last-modified": "Thu, 10 Dec 2026 20:04:29 GMT",
+      "date": "Fri, 11 Dec 2026 05:57:32 GMT",
+      "server": "Apache/2.4.62 (Oracle Linux Server) OpenSSL/3.5.1",
+      "size": 33867,
+      "sha256": "6544746d02c61d67e613f5fbbc6b386a3726feafa39a0bdca84df89f9dc700dd",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "c26db24ad1e2df54929202b00a41a753c5c503d27f2f27de1051d0f2fcb63b68"
     }
   ]
 }

@@ -651,6 +651,28 @@
       "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "available": false,
       "certificateSha256": "e0b350286583711e05f8c2c6dc33efcf688c055e8fd122a78bf58e0fc4e47921"
+    },
+    {
+      "sourceId": "fm03-belo-sic",
+      "title": "FM-03 Belo Campo — Portal municipal de transparência e SIC",
+      "publisher": "Portal público municipal de Belo Campo",
+      "originalUrl": "https://transparencia.belocampo.ba.gov.br/",
+      "retrievedAt": "2026-12-11T05:57:30Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.belocampo.ba.gov.br/",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "33867",
+      "etag": "\"844b-6624d154a928e\"",
+      "last-modified": "Thu, 10 Dec 2026 20:04:29 GMT",
+      "date": "Fri, 11 Dec 2026 05:57:31 GMT",
+      "server": "Apache/2.4.62 (Oracle Linux Server) OpenSSL/3.5.1",
+      "size": 33867,
+      "sha256": "6544746d02c61d67e613f5fbbc6b386a3726feafa39a0bdca84df89f9dc700dd",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "1f46184efc59c158356d2a97c844a7e58b362486fa6d6e6d9f9d3ebe8f538714"
     }
   ]
 }

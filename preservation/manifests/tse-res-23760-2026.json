@@ -306,6 +306,25 @@
       "rawPath": "preservation/snapshots/tse-res-23760-2026/2026-12-04T13-26-47Z.html",
       "available": true,
       "certificateSha256": "83cb64224dbc7a0b0230c0ec8ed43be7924f9ba307334d747f8de4248a2844d2"
+    },
+    {
+      "sourceId": "tse-res-23760-2026",
+      "title": "Resolução TSE nº 23.760/2026",
+      "publisher": "Tribunal Superior Eleitoral",
+      "originalUrl": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "retrievedAt": "2026-12-11T05:53:43Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "content-type": "text/html;charset=utf-8",
+      "date": "Fri, 11 Dec 2026 05:53:43 GMT",
+      "cache-control": "must-revalidate, max-age=0, s-maxage=86400",
+      "size": 329811,
+      "sha256": "92ed935a5d7a5a69ab1311e6d45d187d47775d7688c69a02da4bc59b876b1651",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/tse-res-23760-2026/2026-12-11T05-53-43Z.html",
+      "available": true,
+      "certificateSha256": "61df1ef4779939d189dcc5e270fd1297935e7fc5205fde0d9d26f0b2b13c6953"
     }
   ]
 }

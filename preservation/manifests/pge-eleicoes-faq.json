@@ -266,6 +266,17 @@
       "rawPath": "preservation/snapshots/pge-eleicoes-faq/2026-12-08T23-34-56Z.html",
       "available": true,
       "certificateSha256": "8554935dcf5d105d16bc80f273832d5f79c39752568efe14a623527554846596"
+    },
+    {
+      "sourceId": "pge-eleicoes-faq",
+      "title": "PGE-BA — FAQ Eleições 2026",
+      "publisher": "PGE Bahia",
+      "originalUrl": "https://www.ba.gov.br/pge/perguntas-frequentes-faq",
+      "retrievedAt": "2026-12-11T05:53:38Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "available": false,
+      "certificateSha256": "334264dac4d9727605428f0d430df717293f193a8a8ecb2ebaae833e8642577c"
     }
   ]
 }
