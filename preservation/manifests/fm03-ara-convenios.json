@@ -673,6 +673,28 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "bda1a14b45f6781e2c0a6b3911a6ad29ccabf046c1a3e6f28d58cacd22ebd97d"
+    },
+    {
+      "sourceId": "fm03-ara-convenios",
+      "title": "FM-03 Araçás — Consulta direta de convênios recebidos, com filtro de número e exercício; valor inicial sem filtro não serve como prova de inexistência",
+      "publisher": "Portal público municipal de Araçás",
+      "originalUrl": "https://transparencia.aracas.ba.gov.br/convenios",
+      "retrievedAt": "2026-12-12T05:57:33Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.aracas.ba.gov.br/convenios",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "33867",
+      "etag": "\"844b-6625eda671a01\"",
+      "last-modified": "Fri, 11 Dec 2026 17:16:30 GMT",
+      "date": "Sat, 12 Dec 2026 05:57:34 GMT",
+      "server": "Apache/2.4.62 (Oracle Linux Server) OpenSSL/3.5.1",
+      "size": 33867,
+      "sha256": "8b76c1d7859e9c066282f7cf6c3ea00eb9d3aec42368abcd15f98b3a6cb78d31",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "16dd97b4640063dcc31f7294fa29d7da975f8b371dbb1ffd33c88b581cf72ab2"
     }
   ]
 }

@@ -277,6 +277,28 @@
       "error": "RemoteDisconnected: Remote end closed connection without response",
       "available": false,
       "certificateSha256": "334264dac4d9727605428f0d430df717293f193a8a8ecb2ebaae833e8642577c"
+    },
+    {
+      "sourceId": "pge-eleicoes-faq",
+      "title": "PGE-BA — FAQ Eleições 2026",
+      "publisher": "PGE Bahia",
+      "originalUrl": "https://www.ba.gov.br/pge/perguntas-frequentes-faq",
+      "retrievedAt": "2026-12-12T05:53:58Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/pge/perguntas-frequentes-faq",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "119658",
+      "etag": "\"1797020870\"",
+      "last-modified": "Fri, 11 Dec 2026 20:27:50 GMT",
+      "date": "Sat, 12 Dec 2026 05:54:00 GMT",
+      "cache-control": "private",
+      "size": 119658,
+      "sha256": "15205899989024e0c0f2dfe10d9824096f212be6e7784ed718befd897fb37e88",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pge-eleicoes-faq/2026-12-12T05-53-58Z.html",
+      "available": true,
+      "certificateSha256": "a1e74d85e207c4204e155d20e87724e881bf97becbbb0fec0a1811ddce00f4da"
     }
   ]
 }

@@ -255,6 +255,28 @@
       "error": "RemoteDisconnected: Remote end closed connection without response",
       "available": false,
       "certificateSha256": "eeada4192f5a53b1f5e69049199143af5ce113b23a9b92f4a0c8ee1619b2c23c"
+    },
+    {
+      "sourceId": "govba-6000",
+      "title": "Pacote estadual de aproximadamente R$ 6 bilhões — 03/07/2026",
+      "publisher": "SECOM Bahia",
+      "originalUrl": "https://www.ba.gov.br/comunicacao/noticias/2026-07/383361/audio-governo-do-estado-anuncia-pacote-de-investimentos-de-cerca-de-r-6",
+      "retrievedAt": "2026-12-12T05:53:52Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/comunicacao/noticias/2026-07/383361/audio-governo-do-estado-anuncia-pacote-de-investimentos-de-cerca-de-r-6",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "84725",
+      "etag": "\"1797054832\"",
+      "last-modified": "Sat, 12 Dec 2026 05:53:52 GMT",
+      "date": "Sat, 12 Dec 2026 05:53:53 GMT",
+      "cache-control": "max-age=300, public",
+      "size": 84725,
+      "sha256": "05554d5bdfd0b751c2644399d71d49ba6e4265b7e892af9d2817d03761710c0b",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/govba-6000/2026-12-12T05-53-52Z.html",
+      "available": true,
+      "certificateSha256": "806df632dc50f5f51f0722569c734c3f10639144587bb60b604541e1e2d70aba"
     }
   ]
 }

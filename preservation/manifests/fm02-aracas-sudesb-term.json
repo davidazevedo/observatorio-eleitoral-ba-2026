@@ -145,6 +145,28 @@
       "error": "RemoteDisconnected: Remote end closed connection without response",
       "available": false,
       "certificateSha256": "8df9400500562e283581791f20994ee56485fa901cdaaef47f0fb6a9f50fc304"
+    },
+    {
+      "sourceId": "fm02-aracas-sudesb-term",
+      "title": "FM-02 Araçás — termo SUDESB 31/2026",
+      "publisher": "SUDESB",
+      "originalUrl": "https://www.ba.gov.br/esporte/sites/site-sudesb/files/2026-06/SEI_00142985210_Termo_de_Convenio.pdf",
+      "retrievedAt": "2026-12-12T05:56:47Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/esporte/sites/site-sudesb/files/2026-06/SEI_00142985210_Termo_de_Convenio.pdf",
+      "content-type": "application/pdf",
+      "content-length": "129883",
+      "etag": "\"1fb5b-65526f2af5d6c\"",
+      "last-modified": "Fri, 26 Jun 2026 12:07:08 GMT",
+      "date": "Sat, 12 Dec 2026 05:56:50 GMT",
+      "cache-control": "private",
+      "size": 129883,
+      "sha256": "60bbaa08fcc9d0b2046fe1d1d8bfe8e1ccafde5ca6944c651e608aa0e2e41681",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "2d090f2e53d7b1cad9e85206f20168228cfa7e26ebd3ed663b7c81deb2a97a87"
     }
   ]
 }
