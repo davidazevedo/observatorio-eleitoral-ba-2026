@@ -907,6 +907,27 @@
       "rawPath": "preservation/snapshots/fm02-belo-campo-previa/2026-12-16T06-01-15Z.html",
       "available": true,
       "certificateSha256": "33912cff7cf5a75023c7055336356e9154d97a8ab576d65c9c92e185b6355766"
+    },
+    {
+      "sourceId": "fm02-belo-campo-previa",
+      "title": "FM-02 Belo Campo — comunicação prévia da Cavalgada",
+      "publisher": "Prefeitura de Belo Campo",
+      "originalUrl": "https://www.belocampo.ba.gov.br/Site/Noticias/noticia-030620260948572561-Cavalgada-A-Tradi-o-do-Vaqueiro-movimenta-Belo-Campo-no-pr-ximo-domingo",
+      "retrievedAt": "2026-12-16T21:08:35Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.belocampo.ba.gov.br/Site/Noticias/noticia-030620260948572561-Cavalgada-A-Tradi-o-do-Vaqueiro-movimenta-Belo-Campo-no-pr-ximo-domingo",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "39994",
+      "date": "Wed, 16 Dec 2026 21:08:35 GMT",
+      "cache-control": "private",
+      "server": "Microsoft-IIS/10.0",
+      "size": 39994,
+      "sha256": "72c113e8f95fce84a9f2d38c16b8158260ac352dccd78adda507729896897ef6",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-belo-campo-previa/2026-12-16T21-08-35Z.html",
+      "available": true,
+      "certificateSha256": "acd35961ea8827b5b7b06a7a8770ecaeda75ae45f0709210a03b3b075b63ccf6"
     }
   ]
 }

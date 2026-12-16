@@ -695,6 +695,28 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "79612fac6f915400d8eb6fc151e9d6146d74c3669fc81d73dc0e1da247593747"
+    },
+    {
+      "sourceId": "fm03-belo-despesa-direta",
+      "title": "FM-03 Belo Campo — Consulta direta de despesas e execução municipal, com filtros de exercício e exportações",
+      "publisher": "Portal público municipal de Belo Campo",
+      "originalUrl": "https://transparencia.belocampo.ba.gov.br/despesa",
+      "retrievedAt": "2026-12-16T21:10:07Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.belocampo.ba.gov.br/despesa",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "33947",
+      "etag": "\"849b-662c4ebb7544c\"",
+      "last-modified": "Wed, 16 Dec 2026 19:02:48 GMT",
+      "date": "Wed, 16 Dec 2026 21:10:07 GMT",
+      "server": "Apache/2.4.62 (Oracle Linux Server) OpenSSL/3.5.1",
+      "size": 33947,
+      "sha256": "2919d5fe9d5c7ff8b89540f4e5a89f96df8c2c9aacaff86d764431f465d95ff1",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "bd6d70e7b78d0b92677650ae00185e80af0b3f2ed656a01aa6c8c486683fafbb"
     }
   ]
 }
