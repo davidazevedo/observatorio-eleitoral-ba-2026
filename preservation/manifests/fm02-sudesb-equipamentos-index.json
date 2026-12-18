@@ -717,6 +717,28 @@
       "rawPath": "preservation/snapshots/fm02-sudesb-equipamentos-index/2026-12-17T17-58-46Z.html",
       "available": true,
       "certificateSha256": "929bf975b968622dc42b388d9ee0c8a3dd71a5cd2234b46342190bfb8c687487"
+    },
+    {
+      "sourceId": "fm02-sudesb-equipamentos-index",
+      "title": "FM-02 SUDESB — índice oficial termos e erratas 31 e 32/2026",
+      "publisher": "SUDESB",
+      "originalUrl": "https://www.ba.gov.br/esporte/35/construcoes-e-reformas-de-equipamentos-esportivos",
+      "retrievedAt": "2026-12-18T17:46:06Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/esporte/35/construcoes-e-reformas-de-equipamentos-esportivos",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "336627",
+      "etag": "\"1797615070\"",
+      "last-modified": "Fri, 18 Dec 2026 17:31:10 GMT",
+      "date": "Fri, 18 Dec 2026 17:46:06 GMT",
+      "cache-control": "private",
+      "size": 336627,
+      "sha256": "06795f6c6a1415324770e6f4d0991e9b060113a02a17f5af8371dd94325a4333",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-sudesb-equipamentos-index/2026-12-18T17-46-06Z.html",
+      "available": true,
+      "certificateSha256": "469ae001d573171791b17f6cc163152d6f9c592bbb0315c9cd70320896edee56"
     }
   ]
 }
