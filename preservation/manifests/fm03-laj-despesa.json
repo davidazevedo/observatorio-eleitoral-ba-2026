@@ -2482,6 +2482,26 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "129d22b516f1eb124b5eba761da68176ec73a8525f88247fc46c34450a1578bf"
+    },
+    {
+      "sourceId": "fm03-laj-despesa",
+      "title": "FM-03 Lajedo do Tabocal — Listagem de despesas municipais; requer filtros por período/objeto",
+      "publisher": "Portal público municipal de Lajedo do Tabocal",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/despesa",
+      "retrievedAt": "2026-12-18T05:30:01Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/despesa",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "142823",
+      "date": "Fri, 18 Dec 2026 05:30:12 GMT",
+      "cache-control": "private",
+      "size": 142823,
+      "sha256": "49f1a37b0f8de61876474e817c1d692871aa7d4f01f42c92c4aa30497843d285",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "2ec25043df38a6117608195cd426a07fc466250536361606083fe859f3568f20"
     }
   ]
 }
