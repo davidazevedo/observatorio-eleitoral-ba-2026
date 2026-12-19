@@ -231,6 +231,17 @@
       "rawPath": "preservation/snapshots/fm03-aracas-pncp-item1-results/2026-11-26T08-26-01Z.json",
       "available": true,
       "certificateSha256": "0f81fab2fd4e7ae13ae3b3fed5f94dd2d2efee2f8f11fb86f4bfad18080fa8a1"
+    },
+    {
+      "sourceId": "fm03-aracas-pncp-item1-results",
+      "title": "FM-03 Araçás — resultados oficiais PNCP item 1 (identificado no JSON original)",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16131088000110/compras/2026/7/itens/1/resultados",
+      "retrievedAt": "2026-12-19T17:11:53Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>",
+      "available": false,
+      "certificateSha256": "2a3cd54cf33c41dc42f494552e8f54efd48409fc0ac30a7ede5b7310438ead2a"
     }
   ]
 }
