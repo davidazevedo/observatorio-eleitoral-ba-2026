@@ -280,6 +280,25 @@
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>",
       "available": false,
       "certificateSha256": "86cdbeb11595b6b9fbf4c765b21ddf9123de2e14433ee409f2a6b02ac30d37e7"
+    },
+    {
+      "sourceId": "pncp-cipo-63-itens",
+      "title": "Cipó — itens CE 009/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13808936000195/compras/2026/63/itens",
+      "retrievedAt": "2026-12-20T17:24:02Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13808936000195/compras/2026/63/itens",
+      "content-type": "application/json",
+      "date": "Sun, 20 Dec 2026 17:24:02 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 1332,
+      "sha256": "912125f57c430fc864f8f36a75be723932c74aaac14c6def22d060c41529b1c9",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pncp-cipo-63-itens/2026-12-20T17-24-02Z.json",
+      "available": true,
+      "certificateSha256": "a42b46ddc6292b1c8b09b5afa44bf19c058abf17f6742e1a0008d2b69e72cd50"
     }
   ]
 }
