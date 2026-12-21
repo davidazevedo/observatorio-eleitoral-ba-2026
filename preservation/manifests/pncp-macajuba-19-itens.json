@@ -280,6 +280,17 @@
       "rawPath": "preservation/snapshots/pncp-macajuba-19-itens/2026-12-20T17-24-09Z.json",
       "available": true,
       "certificateSha256": "f07be18d513dd3ac66e6a3a5682d6830c68cbf916f4ae6195040377526335499"
+    },
+    {
+      "sourceId": "pncp-macajuba-19-itens",
+      "title": "Macajuba — itens CE 004/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13810841000106/compras/2026/19/itens",
+      "retrievedAt": "2026-12-21T06:01:44Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "URLError: <urlopen error timed out>",
+      "available": false,
+      "certificateSha256": "7f37e823d5b4a4407362147983e68640f653872c6b9eef0b660ed1c175af772d"
     }
   ]
 }
