@@ -1738,6 +1738,25 @@
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>",
       "available": false,
       "certificateSha256": "9a74d9898cfab01be888d861b6a92dfad07a83849e7868303f26684e87e364e3"
+    },
+    {
+      "sourceId": "fm02-lajedo-pncp-detail",
+      "title": "FM-02 Lajedo — concorrência eletrônica 04/2026",
+      "publisher": "PNCP",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/16434441000131/compras/2026/26",
+      "retrievedAt": "2026-12-21T21:07:51Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/16434441000131/compras/2026/26",
+      "content-type": "application/json",
+      "date": "Mon, 21 Dec 2026 21:07:52 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 2013,
+      "sha256": "3f3f898520c1529652e3ce3b1e35dceda15c1c0c112a8bd1e3d15a837ed6684c",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm02-lajedo-pncp-detail/2026-12-21T21-07-51Z.json",
+      "available": true,
+      "certificateSha256": "eda36ad735b7f416d3d6198e485d383a477a2048aeacedb2a29a92745d7fca0c"
     }
   ]
 }

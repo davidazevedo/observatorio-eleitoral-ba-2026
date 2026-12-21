@@ -2417,6 +2417,24 @@
       "rawPath": "preservation/snapshots/macajuba-diario-index/2026-12-21T06-03-44Z.html",
       "available": true,
       "certificateSha256": "886d4e2002073ef23ca1bc13b1d233e49bf41460970f01c51b70a5189d146e77"
+    },
+    {
+      "sourceId": "macajuba-diario-index",
+      "title": "Macajuba — índice do Diário Oficial 2026",
+      "publisher": "Prefeitura Municipal de Macajuba",
+      "originalUrl": "https://macajuba.ba.gov.br/?page=28&vpage=1",
+      "retrievedAt": "2026-12-21T21:07:29Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://macajuba.ba.gov.br/?page=28&vpage=1",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Mon, 21 Dec 2026 21:07:34 GMT",
+      "size": 2075792,
+      "sha256": "dee4cb987624f1e86dc78fdcd1274bf28b69c58f985266e3a79e961581a0ade4",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/macajuba-diario-index/2026-12-21T21-07-29Z.html",
+      "available": true,
+      "certificateSha256": "e664f6c688befaf3ff8e09cff266fcfeed4f2e71155a8537454d7471d832a0b5"
     }
   ]
 }
