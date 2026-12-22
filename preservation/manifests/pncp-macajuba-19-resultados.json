@@ -291,6 +291,17 @@
       "rawPath": "preservation/snapshots/pncp-macajuba-19-resultados/2026-12-22T06-48-24Z.json",
       "available": true,
       "certificateSha256": "84f85725ff6458183c9852f715ae948e788d4098b9f565543e3198406286e7ae"
+    },
+    {
+      "sourceId": "pncp-macajuba-19-resultados",
+      "title": "Macajuba — resultados do item das 50 moradias",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13810841000106/compras/2026/19/itens/1/resultados",
+      "retrievedAt": "2026-12-22T19:40:43Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "URLError: <urlopen error timed out>",
+      "available": false,
+      "certificateSha256": "e395fa6af22ecd280381f291e4cdaf1ac1fa2b41ab848c20059bf8a65124044d"
     }
   ]
 }

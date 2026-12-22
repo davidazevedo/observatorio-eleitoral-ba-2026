@@ -424,6 +424,17 @@
       "rawPath": "preservation/snapshots/pncp-cipo-63-resultados/2026-12-22T06-48-17Z.json",
       "available": true,
       "certificateSha256": "5a74e2b73e6d672ad75f2b41e5fbe5071ae5ad9dbe973db7eb68127d213eb1c1"
+    },
+    {
+      "sourceId": "pncp-cipo-63-resultados",
+      "title": "Cipó — resultados do item das 50 moradias",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13808936000195/compras/2026/63/itens/7936485/resultados",
+      "retrievedAt": "2026-12-22T19:28:42Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "URLError: <urlopen error timed out>",
+      "available": false,
+      "certificateSha256": "12ed84af119d86e2f96c2390f7a579b6af341334763f1624fb97a40bdb1980eb"
     }
   ]
 }
