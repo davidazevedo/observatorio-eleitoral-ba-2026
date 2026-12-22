@@ -310,6 +310,25 @@
       "error": "URLError: <urlopen error timed out>",
       "available": false,
       "certificateSha256": "1a761781d81a33551072d8db090fccb591f77b605d3fd52a09bf6fc053be842a"
+    },
+    {
+      "sourceId": "pncp-cipo-63-itens",
+      "title": "Cipó — itens CE 009/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13808936000195/compras/2026/63/itens",
+      "retrievedAt": "2026-12-22T06:48:16Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13808936000195/compras/2026/63/itens",
+      "content-type": "application/json",
+      "date": "Tue, 22 Dec 2026 06:48:17 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 1332,
+      "sha256": "912125f57c430fc864f8f36a75be723932c74aaac14c6def22d060c41529b1c9",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pncp-cipo-63-itens/2026-12-22T06-48-16Z.json",
+      "available": true,
+      "certificateSha256": "880369d987b6b0359ade36182804df68783be201d27fe71ba3c1d6a864ce70bf"
     }
   ]
 }
