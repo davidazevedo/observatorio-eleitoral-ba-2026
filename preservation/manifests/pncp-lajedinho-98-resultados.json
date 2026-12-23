@@ -302,6 +302,25 @@
       "error": "URLError: <urlopen error timed out>",
       "available": false,
       "certificateSha256": "0a48266aa1d93b4b3473a6de33dc9ffc0f96dd83f8e37a35bd76212f9969b325"
+    },
+    {
+      "sourceId": "pncp-lajedinho-98-resultados",
+      "title": "Lajedinho — resultados do item das 50 moradias",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13810544000160/compras/2026/98/itens/1/resultados",
+      "retrievedAt": "2026-12-23T06:06:38Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 204,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13810544000160/compras/2026/98/itens/1/resultados",
+      "content-type": "application/json",
+      "date": "Wed, 23 Dec 2026 06:06:39 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pncp-lajedinho-98-resultados/2026-12-23T06-06-38Z.json",
+      "available": true,
+      "certificateSha256": "bf4aa5eed2f8aa5bd14ee1f8a8d9f24bf890f7109c4f6cd173818fd707eb0baf"
     }
   ]
 }

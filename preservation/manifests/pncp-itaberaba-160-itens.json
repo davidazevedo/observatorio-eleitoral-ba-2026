@@ -381,6 +381,25 @@
       "error": "URLError: <urlopen error timed out>",
       "available": false,
       "certificateSha256": "9e8df5c5d718c64a654a27093bd5985ccead50910f6a1e1eac3642a9ddba650e"
+    },
+    {
+      "sourceId": "pncp-itaberaba-160-itens",
+      "title": "Itaberaba — itens controle PNCP 160/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13719646000175/compras/2026/160/itens",
+      "retrievedAt": "2026-12-23T06:06:10Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/13719646000175/compras/2026/160/itens",
+      "content-type": "application/json",
+      "date": "Wed, 23 Dec 2026 06:06:11 GMT",
+      "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+      "size": 1519,
+      "sha256": "e79a4742e0c2574840f2eceb8e8eb1eaea242f06e336ebc4505e05cb5f924705",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/pncp-itaberaba-160-itens/2026-12-23T06-06-10Z.json",
+      "available": true,
+      "certificateSha256": "cdbafca625cfa230512148c72e64641b2c6f945bfef35def66bf5723c7d8c4b0"
     }
   ]
 }
