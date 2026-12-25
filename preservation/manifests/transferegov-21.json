@@ -2626,6 +2626,25 @@
       "rawPath": "preservation/snapshots/transferegov-21/2026-12-24T18-46-03Z.html",
       "available": true,
       "certificateSha256": "34f6182cd2f13d12c1ae1bc5d40194b7b45e57c7fefd01af38135448defbb177"
+    },
+    {
+      "sourceId": "transferegov-21",
+      "title": "Comunicado nº 21/2026 — defeso eleitoral",
+      "publisher": "Transferegov / MGI",
+      "originalUrl": "https://www.gov.br/transferegov/pt-br/comunicados/comunicados-gerais/2026/comunicado-no-21-2026-orientacoes-para-gestao-das-transferencias-durante-o-periodo-de-defeso-eleitoral-e-suspensao-da-emissao-automatica-da-autorizacao-de-inicio-de-obras-aio",
+      "retrievedAt": "2026-12-25T06:03:43Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/transferegov/pt-br/comunicados/comunicados-gerais/2026/comunicado-no-21-2026-orientacoes-para-gestao-das-transferencias-durante-o-periodo-de-defeso-eleitoral-e-suspensao-da-emissao-automatica-da-autorizacao-de-inicio-de-obras-aio",
+      "content-type": "text/html; charset=utf-8",
+      "etag": "W/\"a6f11-ef4lGJcqtTvloKAcx/m8MSQVvws:dtagent10351261123132658aslS:dtagent10351261123132658aslS\"",
+      "date": "Fri, 25 Dec 2026 06:03:44 GMT",
+      "size": 684808,
+      "sha256": "1853fdc2533ee626ebba9322f9e4b7741527f70d6b56f7b6ee50d0e021bbd851",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/transferegov-21/2026-12-25T06-03-43Z.html",
+      "available": true,
+      "certificateSha256": "a49019863f8bc263cac316fabda746ddf7e2354abd18c3b3a5eaa9ab276fed26"
     }
   ]
 }
