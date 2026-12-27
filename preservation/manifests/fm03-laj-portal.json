@@ -962,6 +962,26 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "0d8fbe14f063b138a02c8d74ab256eb0025159681409e9075fb9a519d4f02ae5"
+    },
+    {
+      "sourceId": "fm03-laj-portal",
+      "title": "FM-03 Lajedo do Tabocal — Portal municipal da transparência; menu de despesas/contratos",
+      "publisher": "Portal público municipal de Lajedo do Tabocal",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/transparencia",
+      "retrievedAt": "2026-12-27T18:08:06Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/transparencia",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "36271",
+      "date": "Sun, 27 Dec 2026 18:08:08 GMT",
+      "cache-control": "private",
+      "size": 36271,
+      "sha256": "8cbfc4a3a028d269b1c5627ef72c9d942915eb4a0a9c48ca0768eb8a930ee20f",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "d0ba515ac890b88b53b1de478eff8b8ef3046bfda7938850849db4dcf9c87664"
     }
   ]
 }

@@ -3313,6 +3313,28 @@
       "rawPath": "preservation/snapshots/govba-1700/2026-12-27T05-48-23Z.html",
       "available": true,
       "certificateSha256": "1b3ab71599df6ee7a8940b1981c8a4c3d0e886f0af588a8dc0e9df1665292429"
+    },
+    {
+      "sourceId": "govba-1700",
+      "title": "Pacote estadual superior a R$ 1,7 bilhão — 11/06/2026",
+      "publisher": "SECOM Bahia",
+      "originalUrl": "https://www.ba.gov.br/comunicacao/noticias/2026-06/382803/investimentos-de-mais-de-r-17-bilhao-do-estado-fortalecem-municipios-e",
+      "retrievedAt": "2026-12-27T18:04:59Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ba.gov.br/comunicacao/noticias/2026-06/382803/investimentos-de-mais-de-r-17-bilhao-do-estado-fortalecem-municipios-e",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "105596",
+      "etag": "\"1798394701\"",
+      "last-modified": "Sun, 27 Dec 2026 18:05:01 GMT",
+      "date": "Sun, 27 Dec 2026 18:05:01 GMT",
+      "cache-control": "max-age=300, public",
+      "size": 105596,
+      "sha256": "55f910ec0b2d67aafae9bb39f6814abd811dcb22b83b4a1eeb9ced5cf2370e54",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/govba-1700/2026-12-27T18-04-59Z.html",
+      "available": true,
+      "certificateSha256": "1792493937c5fbe099f5c4b3741acd39281705ffdccd2d2275a2c33819f771eb"
     }
   ]
 }
