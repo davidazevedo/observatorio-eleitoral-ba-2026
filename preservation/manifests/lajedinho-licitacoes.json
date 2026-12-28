@@ -870,6 +870,27 @@
       "rawPath": "preservation/snapshots/lajedinho-licitacoes/2026-12-22T19-24-34Z.html",
       "available": true,
       "certificateSha256": "3634c9fd0570be73c88411273f639983dc3e90848991350be355eb6af266c694"
+    },
+    {
+      "sourceId": "lajedinho-licitacoes",
+      "title": "Lajedinho — Licitações 2026",
+      "publisher": "Prefeitura Municipal de Lajedinho",
+      "originalUrl": "https://transparencia.lajedinho.ba.gov.br/licitacoes",
+      "retrievedAt": "2026-12-28T22:32:28Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://transparencia.lajedinho.ba.gov.br/licitacoes",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "33947",
+      "etag": "\"dnwg76w8y9qkq6z\"",
+      "last-modified": "Mon, 28 Dec 2026 14:50:14 GMT",
+      "date": "Mon, 28 Dec 2026 22:32:31 GMT",
+      "size": 33947,
+      "sha256": "b31777ef988108a5bc5eb068d637aee0ce922789f65400d99ecd47b6d04bb421",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/lajedinho-licitacoes/2026-12-28T22-32-28Z.html",
+      "available": true,
+      "certificateSha256": "9976d569dcd94a5d901295db633576d1cb9815f9d485b5d6ba1e5f564958cb35"
     }
   ]
 }
