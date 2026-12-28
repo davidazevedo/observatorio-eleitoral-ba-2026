@@ -13,6 +13,25 @@
       "error": "HTTPError: HTTP Error 400: Bad Request",
       "available": false,
       "certificateSha256": "67d86262ffb73e1aea1c67607d09dd2cb33c884d81ca81fe523b5f72247c5ba1"
+    },
+    {
+      "sourceId": "fm03-lajedo-pncp-linked-contracts",
+      "title": "PNCP contratos/empenhos associados à concorrência 04/2026",
+      "publisher": "PNCP - Governo Federal",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/contratos/contratacao/2026/26",
+      "retrievedAt": "2026-12-28T06:44:14Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/contratos/contratacao/2026/26",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "0",
+      "cache-control": "no-cache",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/fm03-lajedo-pncp-linked-contracts/2026-12-28T06-44-14Z.html",
+      "available": true,
+      "certificateSha256": "ffbddbf80d6e62529b3175ebaeb88feee5544922130fdb21c77fef7c41415180"
     }
   ]
 }
