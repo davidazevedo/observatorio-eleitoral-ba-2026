@@ -32,6 +32,17 @@
       "rawPath": "preservation/snapshots/fm03-lajedo-pncp-linked-contracts/2026-12-28T06-44-14Z.html",
       "available": true,
       "certificateSha256": "ffbddbf80d6e62529b3175ebaeb88feee5544922130fdb21c77fef7c41415180"
+    },
+    {
+      "sourceId": "fm03-lajedo-pncp-linked-contracts",
+      "title": "PNCP contratos/empenhos associados à concorrência 04/2026",
+      "publisher": "PNCP - Governo Federal",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16434441000131/contratos/contratacao/2026/26",
+      "retrievedAt": "2026-12-29T07:15:03Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "available": false,
+      "certificateSha256": "c7857e5351dd3df616c669da9f30baaaad74c6f036e978f4118c4734dd3aefea"
     }
   ]
 }

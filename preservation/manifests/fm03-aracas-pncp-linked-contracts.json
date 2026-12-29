@@ -32,6 +32,17 @@
       "rawPath": "preservation/snapshots/fm03-aracas-pncp-linked-contracts/2026-12-28T06-44-15Z.html",
       "available": true,
       "certificateSha256": "a3ece7a389c2c55ce67848c190e83f046a0fca386036e337a930f1eb4e1bc13f"
+    },
+    {
+      "sourceId": "fm03-aracas-pncp-linked-contracts",
+      "title": "PNCP contratos/empenhos associados à concorrência 007/2026",
+      "publisher": "PNCP - Governo Federal",
+      "originalUrl": "https://pncp.gov.br/api/pncp/v1/orgaos/16131088000110/contratos/contratacao/2026/7",
+      "retrievedAt": "2026-12-29T07:15:04Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "available": false,
+      "certificateSha256": "dc13466acd8ec72f214ee807312797211bc7bbd6bf85bd4dee45ca1cfe5ee24e"
     }
   ]
 }
