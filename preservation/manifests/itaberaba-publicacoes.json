@@ -1672,6 +1672,27 @@
       "rawPath": "preservation/snapshots/itaberaba-publicacoes/2026-12-28T22-32-43Z.html",
       "available": true,
       "certificateSha256": "b54b684d0be5eace307306dc198f12c36c74aed828694db6c6f59097a8fd3c9f"
+    },
+    {
+      "sourceId": "itaberaba-publicacoes",
+      "title": "Itaberaba — Publicações em Outros Veículos",
+      "publisher": "Prefeitura Municipal de Itaberaba",
+      "originalUrl": "https://sai.io.org.br/ba/itaberaba/Site/PublicacoesOutrosVeiculos",
+      "retrievedAt": "2026-12-29T20:01:59Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://sai.io.org.br/ba/itaberaba/Site/PublicacoesOutrosVeiculos",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "58258",
+      "date": "Tue, 29 Dec 2026 20:02:00 GMT",
+      "cache-control": "private",
+      "server": "Microsoft-IIS/10.0",
+      "size": 58258,
+      "sha256": "774e4770d82ed24681595762dd77e262322f67b9bb4688040235718e1744474a",
+      "rawPreserved": true,
+      "rawPath": "preservation/snapshots/itaberaba-publicacoes/2026-12-29T20-01-59Z.html",
+      "available": true,
+      "certificateSha256": "687890de32e2e56346a9f4cfa6c20bbf64e9fafc98d7b57716ad1627b638a2d8"
     }
   ]
 }
