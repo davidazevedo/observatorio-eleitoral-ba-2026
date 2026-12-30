@@ -1050,6 +1050,26 @@
       "rawReason": "disabled_or_size_limit",
       "available": true,
       "certificateSha256": "ca620cc44aa4f8092d988b5ea707ec25e3ea1a6da37e2009f60c23cfcb5b9ff8"
+    },
+    {
+      "sourceId": "fm03-laj-contratos",
+      "title": "FM-03 Lajedo do Tabocal — Publicações de contratos do município",
+      "publisher": "Portal público municipal de Lajedo do Tabocal",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/publicacaocontrato",
+      "retrievedAt": "2026-12-30T19:39:33Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/publicacaocontrato",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "34950",
+      "date": "Wed, 30 Dec 2026 19:39:39 GMT",
+      "cache-control": "private",
+      "size": 34950,
+      "sha256": "069638b1f66a44b63f0444b5c0b658a5274aceff38fa36d7e00b712b630b54c3",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "93a8ad588087d36e95d030c07a738f08a4e7dfdb740c36a55ff8b14dae5b7f89"
     }
   ]
 }
