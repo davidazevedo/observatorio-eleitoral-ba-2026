@@ -1861,6 +1861,17 @@
       "rawPath": "preservation/snapshots/pncp-itaberaba-160-detail/2026-12-29T20-02-45Z.json",
       "available": true,
       "certificateSha256": "26045d49438567dffc3389392a07f37e82318e7550cdea89c4073318601d0f51"
+    },
+    {
+      "sourceId": "pncp-itaberaba-160-detail",
+      "title": "Itaberaba — controle PNCP 160/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13719646000175/compras/2026/160",
+      "retrievedAt": "2027-01-01T07:00:27Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "available": false,
+      "certificateSha256": "9dc54660e071dcde47e4dc8f5c3a4a1121a0850d4ab89f741b9d5e0706e605ce"
     }
   ]
 }

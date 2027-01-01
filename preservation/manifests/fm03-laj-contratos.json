@@ -1101,6 +1101,26 @@
       "error": "TimeoutError: The read operation timed out",
       "available": false,
       "certificateSha256": "c6fef8a4878ce4e0d2a2fb7e0f1cb08fb042e1a7f0325a2943076c91b042ea51"
+    },
+    {
+      "sourceId": "fm03-laj-contratos",
+      "title": "FM-03 Lajedo do Tabocal — Publicações de contratos do município",
+      "publisher": "Portal público municipal de Lajedo do Tabocal",
+      "originalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/publicacaocontrato",
+      "retrievedAt": "2027-01-01T07:01:09Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "httpStatus": 200,
+      "finalUrl": "https://www.municipioonline.com.br/ba/prefeitura/lajedodotabocal/cidadao/publicacaocontrato",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "34950",
+      "date": "Fri, 01 Jan 2027 07:01:14 GMT",
+      "cache-control": "private",
+      "size": 34950,
+      "sha256": "31e082ec9eea442e91cc4a9d69289d6b9d9b961aaf2760593f4b45a59205fde1",
+      "rawPreserved": false,
+      "rawReason": "disabled_or_size_limit",
+      "available": true,
+      "certificateSha256": "76ef749ea2565acc4b9623e2bd2fcbf970977d1841f7fee3cc4c97c7886939c4"
     }
   ]
 }

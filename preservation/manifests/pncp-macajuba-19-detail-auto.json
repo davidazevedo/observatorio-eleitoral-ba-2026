@@ -1834,6 +1834,17 @@
       "rawPath": "preservation/snapshots/pncp-macajuba-19-detail-auto/2026-12-29T20-03-39Z.json",
       "available": true,
       "certificateSha256": "1bcf508bd36462f0d1abc9d58a78d65800d6e42d4e6d3ab4e8bd66b53753693b"
+    },
+    {
+      "sourceId": "pncp-macajuba-19-detail-auto",
+      "title": "Macajuba — CE 004/2026 / PA 254/2026",
+      "publisher": "Portal Nacional de Contratações Públicas",
+      "originalUrl": "https://pncp.gov.br/api/consulta/v1/orgaos/13810841000106/compras/2026/19",
+      "retrievedAt": "2027-01-01T07:00:32Z",
+      "retrievalAgent": "Observatorio-Eleitoral-Bahia-2026-Preservation/1.0",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "available": false,
+      "certificateSha256": "26f08599364d3c277ae1b78b9200224be12ead56f277330d6a01e574755a9e58"
     }
   ]
 }
